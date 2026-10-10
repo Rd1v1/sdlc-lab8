@@ -1,0 +1,40 @@
+name: sdlc-lab8-site
+services:
+  app:
+    image: sdlc-lab8-site:local
+    build:
+      context: ..
+      dockerfile: lab8/Dockerfile
+    environment:
+      LAB_ADMIN_PASSWORD: ${LAB_ADMIN_PASSWORD:?Run setup-labs.ps1 first}
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 64
+    mem_limit: 256m
+    cpus: 1
+    tmpfs: ["/tmp:size=16m,noexec,nosuid"]
+    volumes: ["../.state/site:/data"]
+    networks: [backend]
+  proxy:
+    image: nginxinc/nginx-unprivileged@sha256:4714e0b1b2577eaa1a6131d07c958b67f0eb68e6d0521e90c6e5287db8cf0bc5
+    entrypoint: [nginx, -g, "daemon off;"]
+    ports: ["127.0.0.1:4281:8080"]
+    user: "101:101"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 32
+    mem_limit: 64m
+    cpus: 0.5
+    tmpfs: ["/tmp:size=16m,noexec,nosuid"]
+    volumes: ["./nginx.conf:/etc/nginx/nginx.conf:ro"]
+    networks: [frontend, backend]
+    depends_on:
+      app:
+        condition: service_healthy
+networks:
+  frontend: {}
+  backend:
+    internal: true

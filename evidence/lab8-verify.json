@@ -1,0 +1,53 @@
+{
+  "runtime_audit": [
+    {
+      "container": "sdlc-site-app-1",
+      "image_id": "sha256:b8cb1ce2d08b06184ece2d716644c673fe3b79c70440a012b29ddd6bb34eff68",
+      "checks": {
+        "non_root": true,
+        "running": true,
+        "read_only_root": true,
+        "not_privileged": true,
+        "drop_all_capabilities": true,
+        "no_new_privileges": true,
+        "memory_limit": true,
+        "pid_limit": true,
+        "cpu_limit": true,
+        "loopback_ports_only": true,
+        "no_docker_socket": true,
+        "backend_network": true,
+        "expected_ports": true,
+        "no_host_namespaces": true,
+        "expected_mount": true
+      }
+    },
+    {
+      "container": "sdlc-site-proxy-1",
+      "image_id": "sha256:4714e0b1b2577eaa1a6131d07c958b67f0eb68e6d0521e90c6e5287db8cf0bc5",
+      "checks": {
+        "non_root": true,
+        "running": true,
+        "read_only_root": true,
+        "not_privileged": true,
+        "drop_all_capabilities": true,
+        "no_new_privileges": true,
+        "memory_limit": true,
+        "pid_limit": true,
+        "cpu_limit": true,
+        "loopback_ports_only": true,
+        "no_docker_socket": true,
+        "backend_network": true,
+        "expected_ports": true,
+        "no_host_namespaces": true,
+        "expected_mount": true
+      }
+    }
+  ],
+  "internal_backend": true,
+  "persistence": {
+    "marker": "Persistent verification a1027d408107c1b0",
+    "before": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>SDLC laboratory</title><style>body{font:17px/1.6 system-ui,sans-serif;background:#eef3f7;color:#18334a;margin:0;padding:48px}main{box-sizing:border-box;max-width:880px;margin:auto;background:white;padding:36px;border-top:6px solid #167e82;border-radius:8px}h1{line-height:1.2}a{color:#126e79}label{display:block;margin:18px 0}input{display:block;padding:9px;font:inherit;border:1px solid #a4b4c0;border-radius:4px}button{padding:10px 22px;background:#146e77;color:white;border:0;border-radius:4px;font:inherit}footer{margin-top:36px;font-size:13px;color:#546e7a}</style><main><h1>Object 99</h1><p>Persistent verification a1027d408107c1b0</p><footer>Local SDLC lab \u00b7 GET interface required by assignment \u00b7 SQLite persistence</footer></main></html>",
+    "after_recreation": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>SDLC laboratory</title><style>body{font:17px/1.6 system-ui,sans-serif;background:#eef3f7;color:#18334a;margin:0;padding:48px}main{box-sizing:border-box;max-width:880px;margin:auto;background:white;padding:36px;border-top:6px solid #167e82;border-radius:8px}h1{line-height:1.2}a{color:#126e79}label{display:block;margin:18px 0}input{display:block;padding:9px;font:inherit;border:1px solid #a4b4c0;border-radius:4px}button{padding:10px 22px;background:#146e77;color:white;border:0;border-radius:4px;font:inherit}footer{margin-top:36px;font-size:13px;color:#546e7a}</style><main><h1>Object 99</h1><p>Persistent verification a1027d408107c1b0</p><footer>Local SDLC lab \u00b7 GET interface required by assignment \u00b7 SQLite persistence</footer></main></html>",
+    "passed": true
+  }
+}
