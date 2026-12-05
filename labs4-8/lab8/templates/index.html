@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заметки — LAB 8</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Заметки</h1>
+      <p>Локальное приложение с хранилищем PostgreSQL</p>
+    </header>
+    <form action="{{ url_for('add_note') }}" method="post">
+      <label for="body">Новая заметка</label>
+      <textarea id="body" name="body" maxlength="240" rows="3" required></textarea>
+      <button>Сохранить</button>
+    </form>
+    <h2>Последние заметки</h2>
+    {% if notes %}
+      <ul>{% for note in notes %}<li>{{ note.body }}</li>{% endfor %}</ul>
+    {% else %}
+      <p>Сохранённых заметок пока нет.</p>
+    {% endif %}
+  </main>
+</body>
+</html>

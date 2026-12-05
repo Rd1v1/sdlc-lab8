@@ -1,0 +1,3 @@
+PASS: web UID=10001, read-only root, no capabilities, loopback port
+PASS: PostgreSQL has no published port, uses internal network and named volume
+PASS: note survived recreation of the PostgreSQL container

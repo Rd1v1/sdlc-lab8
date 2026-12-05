@@ -1,0 +1,7 @@
+*
+!main.py
+!requirements.txt
+!templates/
+!templates/index.html
+!static/
+!static/main.css

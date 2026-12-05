@@ -1,0 +1,61 @@
+name: sdlc-lab8
+services:
+  web:
+    build: .
+    image: sdlc-lab8-web:local
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8088:8080"
+    networks:
+      - frontend
+      - database
+    secrets:
+      - app_password
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 64
+    mem_limit: 256m
+
+  db:
+    image: postgres:17.12-bookworm
+    environment:
+      POSTGRES_DB: lab8
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    networks:
+      - database
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./database/init.sh:/docker-entrypoint-initdb.d/10-lab8.sh:ro
+    secrets:
+      - db_password
+      - app_password
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "lab8"]
+      interval: 4s
+      timeout: 3s
+      retries: 12
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    mem_limit: 384m
+
+networks:
+  frontend:
+  database:
+    internal: true
+
+volumes:
+  db_data:
+
+secrets:
+  db_password:
+    file: ./.secrets/db_password
+  app_password:
+    file: ./.secrets/app_password

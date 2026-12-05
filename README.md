@@ -1,25 +1,12 @@
-# LAB 8 — запуск
+# LAB 8 — безопасность Docker-контейнеров
 
-Команды выполняются в PowerShell из корня репозитория. Требуется Python 3.13+.
-Для контейнеров нужен запущенный Docker Desktop с Linux engine.
+Стенд запускает сайт заметок и PostgreSQL в Docker Compose. Веб-интерфейс доступен локально по адресу [127.0.0.1:8088](http://127.0.0.1:8088/). PostgreSQL находится во внутренней сети Compose и хранит данные в именованном томе.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/setup.ps1
-powershell -ExecutionPolicy Bypass -File scripts/run-site.ps1 start
-```
-
-Откройте http://127.0.0.1:4281. Учебный вход: `admin` / `password`. Стенды LAB 4, 5 и 8 запускайте по одному.
-
-Проверка и сканирование:
+Для запуска нужен Docker Desktop с Linux Engine. Выполните команды в PowerShell из корня репозитория.
 
 ```powershell
-.venv/Scripts/python.exe lab8/verify.py
-powershell -ExecutionPolicy Bypass -File scripts/scan-site.ps1
-.venv/Scripts/python.exe scripts/test.py
+powershell -ExecutionPolicy Bypass -File labs4-8/lab8/setup.ps1
+powershell -ExecutionPolicy Bypass -File labs4-8/lab8/verify.ps1
 ```
 
-Результаты сохраняются в `artifacts/labs4-8`. Остановка с сохранением базы данных:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/run-site.ps1 stop
-```
+[Описание стенда, команды остановки и отчёты проверки](labs4-8/lab8/README.md)
