@@ -1,0 +1,18 @@
+SDLC 8  |  2026-12-19T03:21:08.1864980+03:00
+docker compose -p sdlc8-audit ps (running services)
+
+CONTAINER ID   NAME                STATE     HEALTH       PORTS
+e373cd27fad7   sdlc8-audit-db-1    running   healthy      5432/tcp
+5997e0efbff2   sdlc8-audit-web-1   running   healthy      127.0.0.1:18088->8080/tcp
+
+Container settings from docker inspect
+
+/sdlc8-audit-web-1  UID:GID=10001:10001  ReadOnlyRootfs=true  CapDrop=[ALL]  SecurityOpt=[no-new-privileges:true]
+/sdlc8-audit-db-1  UID:GID=70:70  ReadOnlyRootfs=true  CapDrop=[ALL]  SecurityOpt=[no-new-privileges:true]
+/sdlc8-audit-web-1  RAM(bytes)=268435456  PidsLimit=64  NanoCPUs=1000000000
+/sdlc8-audit-db-1  RAM(bytes)=402653184  PidsLimit=128  NanoCPUs=1000000000
+network=sdlc8-audit_database internal=true
+volume=sdlc8-audit_db_data  destination=/var/lib/postgresql/data
+
+GET http://127.0.0.1:18088/    HTTP 200
+GET http://127.0.0.1:18088/health    HTTP 200    {"status":"ok"}

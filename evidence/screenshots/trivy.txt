@@ -1,0 +1,27 @@
+SDLC 8   /   Trivy   /   image results and Dockerfile checks
+
+BEFORE   |   Trivy 0.74.0   |   2026-12-19T00:12:05.689810305Z   |   evidence/trivy-before.json
+  image    base OS                 records   unique IDs   CRITICAL   HIGH      image ID
+  web      debian 12.15               319          178          2     40      sha256:dd704787f14a40d0
+  db       debian 12.15               720          306          4    141      sha256:850a2f036953dbe0
+
+INTERMEDIATE   |   Trivy 0.74.0   |   2026-12-19T00:15:15.494169287Z   |   evidence/trivy-intermediate.json
+  image    base OS                 records   unique IDs   CRITICAL   HIGH      image ID
+  web      debian 13.8                262          127          0     60      sha256:7929d3b8546661a4
+  db       alpine 3.25.1               78           70          1     33      sha256:14ade0acda6af2a5
+
+AFTER   |   Trivy 0.74.0   |   2026-12-19T00:20:25.518017226Z   |   evidence/trivy-after.json
+  image    base OS                 records   unique IDs   CRITICAL   HIGH      image ID
+  web      alpine 3.25.1                0            0          0      0      sha256:57d1ff417cfa96f7
+  db       alpine 3.25.1                0            0          0      0      sha256:15f7f5bac4859359
+  db/Dockerfile             checks passed 27   failed 0
+  web/Dockerfile            checks passed 27   failed 0
+
+CLEAN   |   Trivy 0.74.0   |   2026-12-19T00:22:14.075234169Z   |   evidence/trivy-clean.json
+  image    base OS                 records   unique IDs   CRITICAL   HIGH      image ID
+  web      alpine 3.25.1                0            0          0      0      sha256:c8da60e1352ad3c4
+  db       alpine 3.25.1                0            0          0      0      sha256:0ba24e23c576b532
+  db/Dockerfile             checks passed 27   failed 0
+  web/Dockerfile            checks passed 27   failed 0
+
+Counts are per image and scan. Zero findings applies only to the scanners, rules and vulnerability DB used.
