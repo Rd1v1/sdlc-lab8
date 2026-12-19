@@ -1,0 +1,19 @@
+ Container sdlc8-recheck-db-1 Recreate 
+ Container sdlc8-recheck-db-1 Recreated 
+ Container sdlc8-recheck-db-1 Starting 
+ Container sdlc8-recheck-db-1 Started 
+ Container sdlc8-recheck-db-1 Waiting 
+ Container sdlc8-recheck-db-1 Healthy 
+PASS sdlc8-recheck-web-1: healthy, uid:gid=10001:10001, memory=256 MiB, pids=64, cpu=1
+     read-only root, no privileges/caps, read-only secret files, no Docker socket
+PASS sdlc8-recheck-db-1: healthy, uid:gid=70:70, memory=384 MiB, pids=128, cpu=1
+     read-only root, no privileges/caps, read-only secret files, no Docker socket
+PASS sdlc8-recheck_database internal, no published database ports, volume=sdlc8-recheck_db_data
+PASS lab8_app: SELECT and INSERT only among checked grants, no administrative rights
+PASS http://127.0.0.1:18188/, /health=200, invalid origin=403, invalid lengths=400, new note=303
+PASS sdlc8-recheck-db-1: healthy, uid:gid=70:70, memory=384 MiB, pids=128, cpu=1
+     read-only root, no privileges/caps, read-only secret files, no Docker socket
+PASS sdlc8-recheck_database internal, no published database ports, volume=sdlc8-recheck_db_data
+PASS lab8_app: SELECT and INSERT only among checked grants, no administrative rights
+PASS db 0fb2c668d641 -> d7d49d141d55, note survived: Lab 8 - persistence check 307c3c6890
+PASS runtime audit and persistence
