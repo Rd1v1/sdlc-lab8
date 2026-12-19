@@ -16,6 +16,14 @@ build/
 artifacts/
 .env
 .secrets
+.env.*
+*.tar
+*.tar.gz
+*.pem
+*.key
+*.log
+*.dump
+*.bak
 .idea/
 .vscode/
 .state/
