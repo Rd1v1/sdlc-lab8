@@ -1,0 +1,13 @@
+PASS sdlc8-clean-web-1: healthy, uid:gid=10001:10001, memory=256 MiB, pids=64, cpu=1
+     read-only root, no privileges/caps, read-only secret files, no Docker socket
+PASS sdlc8-clean-db-1: healthy, uid:gid=70:70, memory=384 MiB, pids=128, cpu=1
+     read-only root, no privileges/caps, read-only secret files, no Docker socket
+PASS sdlc8-clean_database internal, no published database ports, volume=sdlc8-clean_db_data
+PASS lab8_app: SELECT and INSERT only among checked grants, no administrative rights
+PASS http://127.0.0.1:18089/, /health=200, invalid origin=403, invalid lengths=400, new note=303
+PASS sdlc8-clean-db-1: healthy, uid:gid=70:70, memory=384 MiB, pids=128, cpu=1
+     read-only root, no privileges/caps, read-only secret files, no Docker socket
+PASS sdlc8-clean_database internal, no published database ports, volume=sdlc8-clean_db_data
+PASS lab8_app: SELECT and INSERT only among checked grants, no administrative rights
+PASS db b035fa00fdfa -> ec84a10069d5, note survived: Lab 8 - persistence check 9d5d622c70
+PASS runtime audit and persistence

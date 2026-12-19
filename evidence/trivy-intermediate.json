@@ -1,0 +1,711 @@
+{
+  "web": {
+    "trivy": "0.74.0",
+    "created": "2026-12-19T00:15:15.494169287Z",
+    "report_sha256": "07b71618553438bcdec0a4afd77fb1ed8af6ab2f0883330841b369106edfe7fe",
+    "image_id": "sha256:7929d3b8546661a4afa03ec27d2855e39c0097b4a2b54f7323d47551d28d3c55",
+    "os": {
+      "Family": "debian",
+      "Name": "13.8"
+    },
+    "total": 262,
+    "identifiers": 127,
+    "by_severity": {
+      "LOW": 89,
+      "HIGH": 60,
+      "MEDIUM": 98,
+      "UNKNOWN": 15
+    },
+    "with_fixed_version": {
+      "HIGH": 11,
+      "MEDIUM": 28,
+      "LOW": 21
+    },
+    "priority": [
+      {
+        "VulnerabilityID": "CVE-2026-76642",
+        "PkgName": "bsdutils",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78408",
+        "PkgName": "bsdutils",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78409",
+        "PkgName": "bsdutils",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78410",
+        "PkgName": "bsdutils",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-91094",
+        "PkgName": "dpkg",
+        "Severity": "HIGH",
+        "InstalledVersion": "1.22.22",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-54369",
+        "PkgName": "libacl1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.3.2-2+b1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-76642",
+        "PkgName": "libblkid1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78408",
+        "PkgName": "libblkid1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78409",
+        "PkgName": "libblkid1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78410",
+        "PkgName": "libblkid1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-136270",
+        "PkgName": "libc-bin",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41-12+deb13u5",
+        "FixedVersion": "2.41-12+deb13u6"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-136270",
+        "PkgName": "libc6",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41-12+deb13u5",
+        "FixedVersion": "2.41-12+deb13u6"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-76642",
+        "PkgName": "liblastlog2-2",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78408",
+        "PkgName": "liblastlog2-2",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78409",
+        "PkgName": "liblastlog2-2",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78410",
+        "PkgName": "liblastlog2-2",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-76642",
+        "PkgName": "libmount1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78408",
+        "PkgName": "libmount1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78409",
+        "PkgName": "libmount1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78410",
+        "PkgName": "libmount1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2025-69720",
+        "PkgName": "libncursesw6",
+        "Severity": "HIGH",
+        "InstalledVersion": "6.5+20250216-2",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-76642",
+        "PkgName": "libsmartcols1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78408",
+        "PkgName": "libsmartcols1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78409",
+        "PkgName": "libsmartcols1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78410",
+        "PkgName": "libsmartcols1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-119373",
+        "PkgName": "libsqlite3-0",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.46.1-7+deb13u2",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-119374",
+        "PkgName": "libsqlite3-0",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.46.1-7+deb13u2",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-119379",
+        "PkgName": "libsqlite3-0",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.46.1-7+deb13u2",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-119586",
+        "PkgName": "libsqlite3-0",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.46.1-7+deb13u2",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-107494",
+        "PkgName": "libssl3t64",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.5.9-1~deb13u1",
+        "FixedVersion": "3.5.10-1~deb13u1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-124709",
+        "PkgName": "libssl3t64",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.5.9-1~deb13u1",
+        "FixedVersion": "3.5.10-1~deb13u1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-16742",
+        "PkgName": "libsystemd0",
+        "Severity": "HIGH",
+        "InstalledVersion": "257.13-1~deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2025-69720",
+        "PkgName": "libtinfo6",
+        "Severity": "HIGH",
+        "InstalledVersion": "6.5+20250216-2",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-16742",
+        "PkgName": "libudev1",
+        "Severity": "HIGH",
+        "InstalledVersion": "257.13-1~deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-76642",
+        "PkgName": "libuuid1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78408",
+        "PkgName": "libuuid1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78409",
+        "PkgName": "libuuid1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78410",
+        "PkgName": "libuuid1",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-124851",
+        "PkgName": "libzstd1",
+        "Severity": "HIGH",
+        "InstalledVersion": "1.5.7+dfsg-1",
+        "FixedVersion": "1.5.7+dfsg-1+deb13u1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-76642",
+        "PkgName": "login",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78408",
+        "PkgName": "login",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78409",
+        "PkgName": "login",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78410",
+        "PkgName": "login",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-150246",
+        "PkgName": "login.defs",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:4.17.4-2",
+        "FixedVersion": "1:4.17.5-0+deb13u1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-76642",
+        "PkgName": "mount",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78408",
+        "PkgName": "mount",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78409",
+        "PkgName": "mount",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78410",
+        "PkgName": "mount",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2025-69720",
+        "PkgName": "ncurses-base",
+        "Severity": "HIGH",
+        "InstalledVersion": "6.5+20250216-2",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2025-69720",
+        "PkgName": "ncurses-bin",
+        "Severity": "HIGH",
+        "InstalledVersion": "6.5+20250216-2",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-107494",
+        "PkgName": "openssl",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.5.9-1~deb13u1",
+        "FixedVersion": "3.5.10-1~deb13u1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-124709",
+        "PkgName": "openssl",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.5.9-1~deb13u1",
+        "FixedVersion": "3.5.10-1~deb13u1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-107494",
+        "PkgName": "openssl-provider-legacy",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.5.9-1~deb13u1",
+        "FixedVersion": "3.5.10-1~deb13u1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-124709",
+        "PkgName": "openssl-provider-legacy",
+        "Severity": "HIGH",
+        "InstalledVersion": "3.5.9-1~deb13u1",
+        "FixedVersion": "3.5.10-1~deb13u1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-150246",
+        "PkgName": "passwd",
+        "Severity": "HIGH",
+        "InstalledVersion": "1:4.17.4-2",
+        "FixedVersion": "1:4.17.5-0+deb13u1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-9538",
+        "PkgName": "perl-base",
+        "Severity": "HIGH",
+        "InstalledVersion": "5.40.1-6+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-76642",
+        "PkgName": "util-linux",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78408",
+        "PkgName": "util-linux",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78409",
+        "PkgName": "util-linux",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78410",
+        "PkgName": "util-linux",
+        "Severity": "HIGH",
+        "InstalledVersion": "2.41.5-0+deb13u1",
+        "FixedVersion": null
+      }
+    ]
+  },
+  "db": {
+    "trivy": "0.74.0",
+    "created": "2026-12-19T00:17:34.397262214Z",
+    "report_sha256": "b32beaa2f343a17de5dae915d63fd977b5a111b393dbde130429e11c8059a491",
+    "image_id": "sha256:14ade0acda6af2a51c3d6710bc2b8a16f12e58eb147907ec754ae7c332cb8178",
+    "os": {
+      "Family": "alpine",
+      "Name": "3.25.1"
+    },
+    "total": 78,
+    "identifiers": 70,
+    "by_severity": {
+      "HIGH": 33,
+      "MEDIUM": 37,
+      "LOW": 7,
+      "CRITICAL": 1
+    },
+    "with_fixed_version": {
+      "HIGH": 33,
+      "MEDIUM": 37,
+      "LOW": 7,
+      "CRITICAL": 1
+    },
+    "priority": [
+      {
+        "VulnerabilityID": "CVE-2026-124747",
+        "PkgName": "busybox",
+        "Severity": "HIGH",
+        "InstalledVersion": "1.38.0-r9",
+        "FixedVersion": "1.38.0-r12"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-124747",
+        "PkgName": "busybox-binsh",
+        "Severity": "HIGH",
+        "InstalledVersion": "1.38.0-r9",
+        "FixedVersion": "1.38.0-r12"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-124747",
+        "PkgName": "ssl_client",
+        "Severity": "HIGH",
+        "InstalledVersion": "1.38.0-r9",
+        "FixedVersion": "1.38.0-r12"
+      },
+      {
+        "VulnerabilityID": "CVE-2025-68121",
+        "PkgName": "stdlib",
+        "Severity": "CRITICAL",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.24.13, 1.25.7, 1.26.0-rc.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2025-61726",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.24.12, 1.25.6"
+      },
+      {
+        "VulnerabilityID": "CVE-2025-61729",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.24.11, 1.25.5"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-111943",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.26.10, 1.27.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-25679",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.8, 1.26.1"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-27145",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.11, 1.26.4"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-32280",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.9, 1.26.2"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-32281",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.9, 1.26.2"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-32283",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.9, 1.26.2"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-33811",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.10, 1.26.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-33814",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.10, 1.26.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-33818",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.13, 1.26.6, 1.27.0-rc.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-39820",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.10, 1.26.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-39821",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.13, 1.26.6, 1.27.0-rc.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-39822",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.12, 1.26.5, 1.27.0-rc.2"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-39836",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.10, 1.26.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-42499",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.10, 1.26.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-42504",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.11, 1.26.4"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-56853",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.13, 1.26.6, 1.27.0-rc.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-56858",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.13, 1.26.6, 1.27.0-rc.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-56859",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.13, 1.26.6, 1.27.0-rc.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-56860",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.13, 1.26.6, 1.27.0-rc.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-56862",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.25.13, 1.26.6, 1.27.0-rc.3"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78667",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.26.9, 1.27.2"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-78669",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.26.9, 1.27.2"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-97031",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.26.9, 1.27.2"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-97044",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.26.12, 1.27.5"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-97047",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.26.12, 1.27.5"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-97048",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.26.12, 1.27.5"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-97049",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.26.12, 1.27.5"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-97053",
+        "PkgName": "stdlib",
+        "Severity": "HIGH",
+        "InstalledVersion": "v1.24.6",
+        "FixedVersion": "1.26.12, 1.27.5"
+      }
+    ]
+  }
+}

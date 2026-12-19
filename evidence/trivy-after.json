@@ -1,0 +1,47 @@
+{
+  "web": {
+    "trivy": "0.74.0",
+    "created": "2026-12-19T00:20:25.518017226Z",
+    "report_sha256": "72ef69fa2aece063d9a21772394fb63bd31a9638a6e3d2c8c74607fba54594ee",
+    "image_id": "sha256:57d1ff417cfa96f7534faec8aa4efa6178f186acb591678897f4bd08eeb48ef5",
+    "os": {
+      "Family": "alpine",
+      "Name": "3.25.1"
+    },
+    "total": 0,
+    "identifiers": 0,
+    "by_severity": {},
+    "with_fixed_version": {},
+    "priority": []
+  },
+  "db": {
+    "trivy": "0.74.0",
+    "created": "2026-12-19T00:24:10.036720875Z",
+    "report_sha256": "c8f21ad884da1ad221ad1c73a804a0cb9abe673de4d0938e0fa6e46bf941085e",
+    "image_id": "sha256:15f7f5bac4859359d4983b685c9aa82db29523a82ce2b8f5efb07f948fdf8ce2",
+    "os": {
+      "Family": "alpine",
+      "Name": "3.25.1"
+    },
+    "total": 0,
+    "identifiers": 0,
+    "by_severity": {},
+    "with_fixed_version": {},
+    "priority": []
+  },
+  "dockerfile": {
+    "trivy": "0.74.0",
+    "created": "2026-12-19T00:24:11.505019192Z",
+    "report_sha256": "115cd169e7948bcbf152df91bccdba892141b822ca3c4b5073a95b6f21a28237",
+    "checks": {
+      "db/Dockerfile": {
+        "Successes": 27,
+        "Failures": 0
+      },
+      "web/Dockerfile": {
+        "Successes": 27,
+        "Failures": 0
+      }
+    }
+  }
+}
